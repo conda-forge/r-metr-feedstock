@@ -3,7 +3,7 @@
 
 package:
   name: r-metr
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: bc2145759f68ff1d5d854579a8e101e13c08e3f303d5d14ca279b007dcd6c31b
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
